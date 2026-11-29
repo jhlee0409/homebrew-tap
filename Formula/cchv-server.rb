@@ -4,25 +4,25 @@ class CchvServer < Formula
   desc "Omnilogue WebUI server"
   homepage "https://github.com/jhlee0409/omnilogue"
   license "MIT"
-  version "2.2.2"
+  version "2.2.3"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/jhlee0409/omnilogue/releases/download/v#{version}/cchv-server-macos-arm64.tar.gz"
-      sha256 "06bcd65c250ce653709ff86101488ec8644c42442fe9fc0d60bfeb42fc6c749f"
+      sha256 "c22cf153782901ab57673122bee209d4514a38ad93a22a9da67ca19fb9e7b252"
     else
       url "https://github.com/jhlee0409/omnilogue/releases/download/v#{version}/cchv-server-macos-x64.tar.gz"
-      sha256 "179a4df499c2ad7ce5d065e2c27d70ede0370064c12e178ff0e785d11f9ca656"
+      sha256 "c332be09fd74c5d1da9a1d905a43fdeb6913a08f1dcab5d1727a797d30c7e90c"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/jhlee0409/omnilogue/releases/download/v#{version}/cchv-server-linux-arm64.tar.gz"
-      sha256 "4cb42b1b151864c694c007f05e4193c6015e10ee3fa859a651042e49c1caa2d9"
+      sha256 "01514679726cac9532ad3339695f0da8cf179ed14e8dc69dffd28f27c9aa52a4"
     else
       url "https://github.com/jhlee0409/omnilogue/releases/download/v#{version}/cchv-server-linux-x64.tar.gz"
-      sha256 "d8845f3d94d3d92d56a3a8a962945217215abeb061af8bb7b8d2c5b1329a719e"
+      sha256 "94d8a2fd9a3b272edc89a0e8fad9f94ba94215afa5303397d16328866e1c8573"
     end
   end
 
