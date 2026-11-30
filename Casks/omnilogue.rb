@@ -1,6 +1,6 @@
 cask "omnilogue" do
-  version "2.2.3"
-  sha256 "c0f358aa2fff511850cfa2b8fd823778ea4f3b93531bd0d0dc53d307df64d3e6"
+  version "2.2.4"
+  sha256 "5d500d5e4e130d4cf9fa5571fc1900eb8836b72fcc00767065912e77684be492"
 
   url "https://github.com/jhlee0409/omnilogue/releases/download/v#{version}/Claude.Code.History.Viewer_#{version}_universal.dmg"
 
