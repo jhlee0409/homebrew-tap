@@ -2,25 +2,25 @@ class ProcJanitor < Formula
   desc "Automatic orphan process cleanup daemon for macOS"
   homepage "https://github.com/jhlee0409/proc-janitor"
   license "MIT"
-  version "0.10.1"
+  version "0.10.2"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/jhlee0409/proc-janitor/releases/download/v#{version}/proc-janitor-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "f2fde48e9dec7bb0004aacb0a3dd324b64505093d45c72e61c8482cde41d1c73"
+      sha256 "b79012ec41518ec36186e3d65243aa3bcb96c1ebb2157f68175962d26441f239"
     else
       url "https://github.com/jhlee0409/proc-janitor/releases/download/v#{version}/proc-janitor-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "025051d5b4686357d02d527997dc2df83c97ba666509c7823fa85186141cbf88"
+      sha256 "688afbb7ed2cc42ab8a255c081bdd18d78a1461660c395eb73978c53319ba753"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/jhlee0409/proc-janitor/releases/download/v#{version}/proc-janitor-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7ed42ce233f6bce89981f89f81e5b986cb81e49c5d735fb0593f2b57d3d6977d"
+      sha256 "62a8ab32312ad34babc9228f68354c793861f5cdb7cfca4e8f3d84f9ca7e5ab6"
     else
       url "https://github.com/jhlee0409/proc-janitor/releases/download/v#{version}/proc-janitor-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "bb6111bcc5fb8dcd7bd41bf647abfe169143705aa6a530e40255f4a61f0cb67c"
+      sha256 "63d18721c4028627efd0d757f97fd9199fb6a94698d95a412ec2c854821388df"
     end
   end
 
